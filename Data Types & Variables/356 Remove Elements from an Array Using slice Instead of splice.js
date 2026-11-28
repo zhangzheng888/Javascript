@@ -4,3 +4,6 @@ JavaScript offers the splice method for this, which takes arguments for the inde
 then the number of items to remove. If the second argument is not provided, the default is to remove items through 
 the end. However, the splice method mutates the original array it is called on. Here's an example:
 */
+
+const cities = ["Chicago", "Delhi", "Islamabad", "London", "Berlin"];
+cities.splice(3, 1);
