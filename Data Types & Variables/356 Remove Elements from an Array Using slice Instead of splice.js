@@ -9,5 +9,6 @@ const cities = ["Chicago", "Delhi", "Islamabad", "London", "Berlin"];
 cities.splice(3, 1);
 
 /*
-Here splice returns the string London and deletes it from the cities array. cities will have the value ["Chicago", "Delhi", "Islamabad", "Berlin"].
+Here splice returns the string London and deletes it from the cities array. cities will have the value 
+["Chicago", "Delhi", "Islamabad", "Berlin"].
 */
