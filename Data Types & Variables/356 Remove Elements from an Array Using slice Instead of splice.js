@@ -17,5 +17,6 @@ can be saved into a variable. Recall that the slice method takes two arguments f
 slice (the end is non-inclusive), and returns those items in a new array. Using the slice method instead of splice 
 helps to avoid any array-mutating side effects.
 
-Rewrite the function nonMutatingSplice by using slice instead of splice. It should limit the provided cities array to a length of 3, and return a new array with only the first three items.
+Rewrite the function nonMutatingSplice by using slice instead of splice. It should limit the provided cities array 
+to a length of 3, and return a new array with only the first three items.
 */
