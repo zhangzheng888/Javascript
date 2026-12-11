@@ -6,3 +6,8 @@ original arrays. Here's an example:
 */
 
 [1, 2, 3].concat([4, 5, 6]);
+
+/*
+The returned array would be [1, 2, 3, 4, 5, 6].
+
+*/
