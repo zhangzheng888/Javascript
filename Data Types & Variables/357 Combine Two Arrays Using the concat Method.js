@@ -15,10 +15,7 @@ The function should return the concatenated array.
 */
 
 function nonMutatingConcat(original, attach) {
-  // Only change code below this line
-
-
-  // Only change code above this line
+  return original.concat(attach);
 }
 
 const first = [1, 2, 3];
