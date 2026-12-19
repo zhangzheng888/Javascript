@@ -7,3 +7,6 @@ on, which mutates that array.
 
 Here's an example:
 */
+
+const arr = [1, 2, 3];
+arr.push(4, 5, 6);
